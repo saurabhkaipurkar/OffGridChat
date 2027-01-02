@@ -1,0 +1,37 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Signing keys and passwords: never commit these
+*.jks
+*.keystore
+*.p12
+keystore.properties
+secrets.properties
+
+# Build output
+/app/release/
+/app/debug/
+*.apk
+*.aab
+*.hprof
+.kotlin/
+
+# Android Studio settings of this computer only
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
+
+# Private notes
+/docs/PRODUCTION_AUDIT.md
